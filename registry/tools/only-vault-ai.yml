@@ -3,7 +3,7 @@ name: Only Vault AI
 type: tool
 summary: A personal data vault any AI (Minds, Muse or your own) can use without seeing the data. It runs only yes/no checks you approve and books with your passport from the enclave.
 url: https://github.com/wardumb-t3/only-vault-ai
-demo_url: https://minds.72-60-43-195.sslip.io/
+demo_url: https://onlyvault.72-60-43-195.sslip.io/
 pillars: [privacy, delegation, human-in-loop]
 stack: [rust, wasm, typescript, node, vite]
 runtime: t3n
