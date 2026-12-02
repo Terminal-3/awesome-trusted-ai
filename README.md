@@ -46,8 +46,8 @@ the community or their code-owners.
 
 | Badge | Meaning |
 | --- | --- |
-| ![Built by T3N](https://img.shields.io/badge/built_by-T3N-0b2a4a) | Made and maintained by the Terminal 3 team |
-| ![Secured on T3N](https://img.shields.io/badge/secured_on-T3N-1f8fbf) | Community entry, **verified**: it runs on T3N, its WASM hash reproduces from source, and two maintainers reviewed it |
+| ![Built by T3N](.github/assets/badges/built-by-t3n.svg) | Made and maintained by the Terminal 3 team |
+| ![Secured on T3N](.github/assets/badges/secured-on-t3n.svg) | Community entry, **verified**: it runs on T3N, its WASM hash reproduces from source, and two maintainers reviewed it |
 
 Tags such as `privacy` or `spend-control` name the security control an entry demonstrates.
 
@@ -58,22 +58,22 @@ Tags such as `privacy` or `spend-control` name the security control an entry dem
 
 End-to-end apps you can run, fork or modify.
 
-- [Safe Flight Booking for Muse](https://github.com/wardumb-t3/safe-flight-booking-muse) ![Built by T3N](https://img.shields.io/badge/built_by-T3N-0b2a4a) — Meta's Muse agent books real flights without ever seeing the passport. It's scanned on the phone, sealed to the user's vault and sent to Duffel from the enclave. `privacy` `delegation` · rust, wasm, node, vite · Uses Z-Tenant Flight, Private Doc Scanner
-- [Spend-Controlled Call-Centre Agent](https://github.com/Terminal-3/adk-circle-call-centre-agent-demo) ![Built by T3N](https://img.shields.io/badge/built_by-T3N-0b2a4a) — Support agent buys paid lookups over x402/USDC with an allowlist, per-call cap, session budget, tamper-evident ledger and one-click revoke. `spend-control` `audit` · typescript, rust, wasm, nextjs · Uses Spend Guard
+- [Safe Flight Booking for Muse](https://github.com/wardumb-t3/safe-flight-booking-muse) ![Built by T3N](.github/assets/badges/built-by-t3n.svg) — Meta's Muse agent books real flights without ever seeing the passport. It's scanned on the phone, sealed to the user's vault and sent to Duffel from the enclave. `privacy` `delegation` · rust, wasm, node, vite · Uses Z-Tenant Flight, Private Doc Scanner
+- [Spend-Controlled Call-Centre Agent](https://github.com/Terminal-3/adk-circle-call-centre-agent-demo) ![Built by T3N](.github/assets/badges/built-by-t3n.svg) — Support agent buys paid lookups over x402/USDC with an allowlist, per-call cap, session budget, tamper-evident ledger and one-click revoke. `spend-control` `audit` · typescript, rust, wasm, nextjs · Uses Spend Guard
 
 ## 🔐 Workflows
 
 Confidential functions that run sealed in the enclave. Deploy or fork.
 
-- [Agent Vault Starter](https://github.com/Terminal-3/agent-vault-starter) ![Built by T3N](https://img.shields.io/badge/built_by-T3N-0b2a4a) — Lets an AI ask yes/no questions about a customer, like "over 18?" or "KYC verified?", and get only true or false, never the record itself. `privacy` `credentials` · rust, wasm
-- [Spend Guard](https://github.com/Terminal-3/adk-circle-call-centre-agent-demo/tree/main/contract) ![Built by T3N](https://img.shields.io/badge/built_by-T3N-0b2a4a) — Lets an AI pay for services only to approved payees, within a per-payment cap and a total budget; every payment is logged and can be stopped instantly. `spend-control` `audit` · rust, wasm · [Source](https://github.com/Terminal-3/adk-circle-call-centre-agent-demo)
-- [Z-Tenant Flight](https://github.com/Terminal-3/z-tenant-flight) ![Built by T3N](https://img.shields.io/badge/built_by-T3N-0b2a4a) — Lets an AI search and book flights while the traveller's name, contact and passport details go only to the airline, straight from a sealed enclave. `privacy` `egress-control` · rust, wasm, typescript
+- [Agent Vault Starter](https://github.com/Terminal-3/agent-vault-starter) ![Built by T3N](.github/assets/badges/built-by-t3n.svg) — Lets an AI ask yes/no questions about a customer, like "over 18?" or "KYC verified?", and get only true or false, never the record itself. `privacy` `credentials` · rust, wasm
+- [Spend Guard](https://github.com/Terminal-3/adk-circle-call-centre-agent-demo/tree/main/contract) ![Built by T3N](.github/assets/badges/built-by-t3n.svg) — Lets an AI pay for services only to approved payees, within a per-payment cap and a total budget; every payment is logged and can be stopped instantly. `spend-control` `audit` · rust, wasm · [Source](https://github.com/Terminal-3/adk-circle-call-centre-agent-demo)
+- [Z-Tenant Flight](https://github.com/Terminal-3/z-tenant-flight) ![Built by T3N](.github/assets/badges/built-by-t3n.svg) — Lets an AI search and book flights while the traveller's name, contact and passport details go only to the airline, straight from a sealed enclave. `privacy` `egress-control` · rust, wasm, typescript
 
 ## 🧰 Tools
 
 SDKs, scanners, CLIs and MCP servers.
 
-- [Private Doc Scanner](https://github.com/Terminal-3/private-doc-scanner) ![Built by T3N](https://img.shields.io/badge/built_by-T3N-0b2a4a) — On-device OCR for passports, payslips and bank statements — the user confirms fields, only those are sealed to their vault, and enclave checks return pass/fail. `privacy` `credentials` · typescript, rust, wasm, pwa
+- [Private Doc Scanner](https://github.com/Terminal-3/private-doc-scanner) ![Built by T3N](.github/assets/badges/built-by-t3n.svg) — On-device OCR for passports, payslips and bank statements — the user confirms fields, only those are sealed to their vault, and enclave checks return pass/fail. `privacy` `credentials` · typescript, rust, wasm, pwa
 
 ## 🤖 Agents
 

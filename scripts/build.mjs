@@ -7,8 +7,8 @@ import { ROOT, SECTIONS, loadEntries } from './lib.mjs';
 const START = '<!-- registry:start -->';
 const END = '<!-- registry:end -->';
 const BADGES = {
-  'built-by-t3n': '![Built by T3N](https://img.shields.io/badge/built_by-T3N-0b2a4a)',
-  'secured-on-t3n': '![Secured on T3N](https://img.shields.io/badge/secured_on-T3N-1f8fbf)',
+  'built-by-t3n': '![Built by T3N](.github/assets/badges/built-by-t3n.svg)',
+  'secured-on-t3n': '![Secured on T3N](.github/assets/badges/secured-on-t3n.svg)',
   none: '',
 };
 
