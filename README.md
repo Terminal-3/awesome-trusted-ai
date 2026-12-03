@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src=".github/assets/banner.png" alt="Awesome Trusted AI: agents, workflows and tools that run sealed inside TEEs. Private by default, permissioned by design, auditable by proof. Powered by T3N, community maintained." width="100%">
+
 # Awesome Trusted AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 <sub>powered by <a href="https://agents.terminal3.io/?ref=awesome">T3N</a></sub>
