@@ -1,0 +1,40 @@
+id: only-vault-ai
+name: Only Vault AI
+type: workflow
+summary: "A personal data vault any AI can use without seeing the data: it runs only the yes/no checks you approve, and books with your passport from the enclave."
+url: https://github.com/wardumb-t3/only-vault-ai
+pillars:
+  - identity
+  - human-in-loop
+works_with:
+  - any-t3n-agent
+  - claude
+  - chatgpt
+  - muse
+runtime: t3n
+t3n_features:
+  - http-placeholders
+  - sealed-maps
+  - t3n-sdk
+  - tenant-contract
+badge: none
+business_function: identity-kyc
+pain: Personal AIs need your age, nationality or passport to act for you, but anything pasted into a chat can be logged, kept or leaked.
+provider:
+  name: ian
+contract:
+  wit_world: only-vault-ai
+  version: 0.10.0
+  functions:
+    - set-policy
+    - get-policy
+    - forget
+    - add-check
+    - approve-check
+    - remove-check
+    - propose-check
+    - vault-state
+    - run-check
+    - request-launch
+    - launch-interest
+added: 2026-12-07
