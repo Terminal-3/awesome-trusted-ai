@@ -1,0 +1,10 @@
+id: neomundi-booking-audit
+name: Checking booking replies with n8n and NeoMundi
+type: learn
+summary: "Learn to spot false booking confirmations by comparing replies with a reservation ledger, then check which alerts need human review."
+url: https://github.com/neomundi-io/neomundi-use-cases/blob/main/evidence/n8n-neomundi-reservations/README.md
+pillars: [audit, human-in-loop]
+stack: [n8n, nodejs]
+runtime: other
+badge: none
+added: 2026-12-23
